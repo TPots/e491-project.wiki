@@ -1,13 +1,13 @@
-# Installation
+## Installation
 
-# Setting up a new CAVE
+## Setting up a new CAVE
 
-# Using an Azure Kinect Tracker
+## Using an Azure Kinect Tracker
 
-# Using Other Tracking Devices 
+## Using Other Tracking Devices 
 
-# Calibration
+## Calibration
 
-# Using the Simulator
+## Using the Simulator
 
-# Exporting Project
+## Exporting Project
