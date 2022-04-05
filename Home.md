@@ -1,4 +1,3 @@
-# GRoTTo
 GRoTTO brings a new take on VR experiences and it aims to free users from the constraints and discomfort that comes from conventional VR Headsets. GRoTTo supports most off-the-shelf monitors and transforms a static media experience into an immersive and engaging one. The platform was designed with developers in mind, and it allows Unity developers to quickly and seamlessly integrate VR into their existing content. 
 
 - To learn more about GroTTo, you can view the following video: 
