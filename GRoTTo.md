@@ -10,9 +10,3 @@ GRoTTO brings a new take on VR experiences and it aims to free users from the co
 # Demo
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/24803574/161666501-537b641c-83e5-47bc-918b-f01a143b6ba9.gif)  
 **TODO: Replace with Better Gif**
-
-# Get Started 
-
-# System Design
-
-## Simulator
