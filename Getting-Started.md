@@ -30,11 +30,11 @@ If you have multiple GPUs, you may want to modify the `GpuDeviceID` to the ID of
 
 We need to build the application in order to run the simulator. If you already have the `KinectSim.exe` file, skip this step. Otherwise, open `KinectSim/KinectSim.csproj` in Visual Studio and select "Configuration Manager..." in the Build menu. 
 
-INSERT IMAGE
+[[https://github.com/TPots/e491-project/blob/main/pictures/vsmenu_annotated.jpg]]
 
 Under Configuration, select "Debug" if you would like to test and debug the application, otherwise select "Release" for better performance. Ensure that the Platform is set to x64, as the Body Tracking SDK requires an x64 platform.
 
-INSERT IMAGE
+[[https://github.com/TPots/e491-project/blob/main/pictures/configmanager.jpg]]
 
 Next, click "Build Solution" or press F7. The output window should show the build has succeeded or is up-to-date. If the build has failed, read the Error List and fix any errors before trying again.
 
@@ -44,7 +44,7 @@ You should now have an executable called `KinectSim.exe` in the folder `KinectSi
 
 Run `KinectSim.exe`. This will open up a new window that will eventually prompt you to "Enter the name of the recording: ". Type in the file path - if the recording is located in the same folder as the executable, you can simply type the name of the recording, but otherwise you may have to type in the absolute file path. If the file was successfully found, then the window should indicate "Recording opened for playback". Once the window prints "Tracker initialized", the simulator has started running and is broadcasting the recorded data.
 
-INSERT IMAGE
+[[https://github.com/TPots/e491-project/blob/main/pictures/sim_console.jpg]]
 
 At the end of the recording, the window will print the total elapsed time and the tracking speed in frames per second (FPS). You can then press enter to exit the application.
 
