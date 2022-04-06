@@ -1,6 +1,34 @@
 ## Installation
 
-## Setting up a new CAVE
+<img src="/pictures/github.png" width = "25%" height="25%">
+Under the "code" menu on Github download the repository or otherwise clone into a Unity project folder. Open the project in Unity and wait for Unit to load in assets added as part of the repository.
+
+## Setting up a new CAVE 
+
+### Terminology
+
+The following terms are used in the documentation. The terms definitions are as follows:
+
+| Term  | Description |
+| --- | --- |
+| Root | The game object representing the physical device used to track a user's position. Acts as the origin (0,0,0) for the Unity scripts used for tracking and projection.  |
+| Game object | A Unity C# class used to define objects that exist in the editor. |
+| Scriptable object | A C# class which defines a configurable asset that can be instantiated by Unity. |
+| Setup object | A scriptable object that defines the cave configuration parameters used to instantiate the game objects required by the cave scripts. |
+|Prefab| A pre-configured Unity game object. |
+
+### Coordinate System
+
+In order to configure the setup, the following coordinate system is used across all scripts assuming an initial reference of a user standing facing a tracking device.
+
+|Unity Axis Direction| Physical Equivalent |
+|---|---|
+|X+| Right|
+|X-| Left|
+|Y+| Up|
+|Y-| Down |
+|Z+|Forwards|
+|Z-|Backwards|
 
 ### Template Configuration
 
