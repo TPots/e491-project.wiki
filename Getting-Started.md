@@ -42,7 +42,9 @@ You should now have an executable called `KinectSim.exe` in the folder `KinectSi
 
 ### Run the Simulator
 
-Run `KinectSim.exe`. This will open up a new window that will eventually prompt you to enter the name of the recording. Type in the file path - if the recording is located in the same folder as the executable, you can simply type the name of the recording, but otherwise you may have to type in the absolute file path. If the file was successfully found, then the window should indicate "Recording opened for playback". Once the window prints "Tracker initialized", the simulator has started running and is broadcasting the recorded data.
+Run `KinectSim.exe`. This will open up a new window that will eventually prompt you to enter the name of the recording. Type in the file path - if the recording is located in the same folder as the executable, you can simply type the name of the recording, but otherwise you may have to type in the absolute file path. If the file was successfully found, then the window should indicate "Recording opened for playback". 
+
+Once the window prints "Tracker initialized", the simulator has started running and is broadcasting the recorded data.
 
 [[https://github.com/TPots/e491-project/blob/main/pictures/sim_console.jpg]]
 
