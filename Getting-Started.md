@@ -141,6 +141,8 @@ The number of displays the setup contains are entered into the field "Number of 
 
 ## Using an Azure Kinect Tracker
 
-## Using Other Tracking Devices 
+To set up the Azure Kinect, please follow the official Microsoft documentation: 
+- [Azure Kinect SDK](https://docs.microsoft.com/en-us/azure/kinect-dk/set-up-azure-kinect-dk)
+- [Azure Kinect Body Tracking SDK](https://docs.microsoft.com/en-us/azure/kinect-dk/body-sdk-setup)
 
 ## Exporting Project
