@@ -1,3 +1,4 @@
+# Installation and Requirements
 ## Minimum System Requirements
 
 - Seventh Gen Intel® CoreTM i5 Processor (Quad Core 2.4 GHz or faster)
