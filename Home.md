@@ -2,7 +2,7 @@ GRoTTO brings a new take on VR experiences and it aims to free users from the co
 
 - To learn more about GroTTo, you can view the following video: 
 [GRoTTo Video](https://www.youtube.com/watch?v=ygxnYU2qocc&list=PLjFm8PBGO0F8R7bRY151yyy9ZPIW3Z2_F&index=7)
-- Some demo scenes can be found here: **TODO: INSERT LINK**
+- Quickly get started by loading one of the demo scenes found (here)[https://github.com/TPots/e491-project/tree/main/Assets/Demos]
 - Setup Instructions for GroTTo can be found on the [Getting Started](https://github.com/TPots/e491-project/wiki/Getting-Started) page
 
 
