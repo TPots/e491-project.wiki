@@ -8,4 +8,4 @@
 
 <img src="https://github.com/TPots/e491-project/blob/main/pictures/github.png" width = "50%" height="50%">
 
-If you wish to collaborate or contribute to this project, simply download or clone this repository, from the "code" menu on Github. Open the project in Unity and wait for Unity to load in assets added as part of the repository.
+If you wish to collaborate or contribute to this project, simply download or clone this repository, from the "code" menu on Github. Open the project in Unity and wait for Unity to load in assets added as part of the repository. Take a look at the list of [Open Issues](https://github.com/TPots/e491-project/issues) to begin contributing to this project.
