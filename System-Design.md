@@ -1,4 +1,4 @@
-## GRoTTo System Diagram
+# GRoTTo System Diagram
 ![image](https://user-images.githubusercontent.com/24803574/162171118-d2fa87fe-18b1-4fe7-a3fa-8fcc933806cc.png)
 GRoTTo is designed in accordance to three key design principles: simplicity, modularity and scalability. The system decouples tracker and CAVE design and utilizes ZMQ to develop a simple yet effective protocol to stream sensor data into the Unity CAVE Environment.  
 ## Key Features
