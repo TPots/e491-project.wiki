@@ -140,6 +140,6 @@ The number of displays the setup contains are entered into the field "Number of 
   <img src="https://github.com/TPots/e491-project/blob/main/pictures/alignment_low.png" width = "50%" height="50%">
 
 ## Setting up User Tracker
-- If using an Azure Kinect device, you may use the provided `KinectZMQ` server application or the `KinectSim` server application.
-- To use other tracking devices, take a look at (this page)[page] on instructions on how to create your own ZMQ server
+- If using an Azure Kinect device, you may use the provided `KinectZMQ` server application or the `KinectSim` server application. See [Azure Kinect ZMQ Tracker and Simulator](https://github.com/TPots/e491-project/wiki/Azure-Kinect-ZMQ-Tracker-and-Simulator)
+- To use other tracking devices, take a look at [this page](page) on instructions on how to create your own ZMQ server
 
