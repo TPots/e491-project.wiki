@@ -1,5 +1,5 @@
 ## Installation
-
+https://github.com/TPots/e491-project/blob/main/pictures/github.png
 [[https://github.com/TPots/e491-project/pictures/github.png]]
 Under the "code" menu on Github download the repository or otherwise clone into a Unity project folder. Open the project in Unity and wait for Unit to load in assets added as part of the repository.
 
@@ -34,7 +34,7 @@ In order to configure the setup, the following coordinate system is used across 
 
 The data structure defining the configuration template is encoded in a scriptable object which can be created by right clicking on the asset menu in Unity and selecting "Cave Setup" under the "create" sub-menu. Setup object's are spawned with the default name "new cave setup".
 
-<img src="https://github.com/TPots/e491-project/pictures/asset_menu.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/asset_menu.png" width = "50%" height="50%">
 
 The setup editor can open by either double clicking on the "new setup object" or by clicking the button "Open Editor" under the inspector for the setup object.
 
