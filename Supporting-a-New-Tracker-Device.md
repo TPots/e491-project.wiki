@@ -1,3 +1,4 @@
+# Supporting a New Tracker Device 
 To implement a server for a new tracker device, the following requirements must be met:
 
 ## Requirements
