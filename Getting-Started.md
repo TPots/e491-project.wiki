@@ -1,6 +1,7 @@
 ## Installation
-https://github.com/TPots/e491-project/blob/main/pictures/github.png
-[[https://github.com/TPots/e491-project/pictures/github.png]]
+
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/github.png" width = "50%" height="50%">
+
 Under the "code" menu on Github download the repository or otherwise clone into a Unity project folder. Open the project in Unity and wait for Unit to load in assets added as part of the repository.
 
 ## Setting up a new CAVE 
@@ -38,21 +39,21 @@ The data structure defining the configuration template is encoded in a scriptabl
 
 The setup editor can open by either double clicking on the "new setup object" or by clicking the button "Open Editor" under the inspector for the setup object.
 
-<img src="https://github.com/TPots/e491-project/pictures/inspector.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/inspector.png" width = "50%" height="50%">
 
 After opening the editor, the following window will open which the setup object can be configured.
 
-<img src="https://github.com/TPots/e491-project/pictures/template_pane.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/template_pane.png" width = "50%" height="50%">
 
 #### Label
 
-<img src="https://github.com/TPots/e491-project/pictures/label.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/label.png" width = "50%" height="50%">
 
 The label field controls the name of the Unity game object spawned. Game objects spawned by the cave scripts are tagged with the "cave-<label>" prefix. Note that when spawning the game objects, the script will look for game objects with labels matching "cave-<label>" and delete them before spawning a new game object  
 
 #### Root
 
-<img src="https://github.com/TPots/e491-project/pictures/root.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/root.png" width = "50%" height="50%">
  
  The root pane contains the fields used to define the coordinates and orientation of the root entity in the Unity world space.
  
@@ -66,7 +67,7 @@ Note that the "Root Scale" parameter is used to define the scale of all objects 
  
 #### User
 
-<img src="https://github.com/TPots/e491-project/pictures/user.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/user.png" width = "50%" height="50%">
  
 | Field | Description |
 | --- | --- |
@@ -78,13 +79,13 @@ Note that the "Root Scale" parameter is used to define the scale of all objects 
 
 ##### Number of displays
 
-<img src="https://github.com/TPots/e491-project/pictures/number_of_displays.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/number_of_displays.png" width = "50%" height="50%">
  
 The number of displays the setup contains are entered into the field "Number of Displays''. Note that Unity is limited to a maximum of eight displays so the field is capped at eight.
 
 ##### Display Configuration
 
-<img src="https://github.com/TPots/e491-project/pictures/display.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/display.png" width = "50%" height="50%">
  
   As the number of displays changes, the left pane is dynamically updated with buttons for each display defined. Upon selecting a display from the left pane, the configurable parameters are drawn on the right pane.
  
@@ -99,7 +100,7 @@ The number of displays the setup contains are entered into the field "Number of 
 
 #### Function Buttons
 
-<img src="https://github.com/TPots/e491-project/pictures/functions.png" width = "50%" height="50%">
+<img src="https://github.com/TPots/e491-project/blob/main/pictures/functions.png" width = "50%" height="50%">
  
   |Field|Description|
   |---|---|
@@ -120,23 +121,23 @@ The number of displays the setup contains are entered into the field "Number of 
  
   #### Example of Correct Structure Alignment
  
-  <img src="https://github.com/TPots/e491-project/pictures/alignment_correct.png" width = "50%" height="50%">
+  <img src="https://github.com/TPots/e491-project/blob/main/pictures/alignment_correct.png" width = "50%" height="50%">
  
   #### Example of Left Misalignment
  
-  <img src="https://github.com/TPots/e491-project/pictures/alignment_left.png" width = "50%" height="50%">
+  <img src="https://github.com/TPots/e491-project/blob/main/pictures/alignment_left.png" width = "50%" height="50%">
 
   #### Example of Right Misalignment
 
-  <img src="https://github.com/TPots/e491-project/pictures/alignment_right.png" width = "50%" height="50%">
+  <img src="https://github.com/TPots/e491-project/blob/main/pictures/alignment_right.png" width = "50%" height="50%">
 
   #### Example of High Height Misalignment
 
-  <img src="https://github.com/TPots/e491-project/pictures/alignment_high.png" width = "50%" height="50%">
+  <img src="https://github.com/TPots/e491-project/blob/main/pictures/alignment_high.png" width = "50%" height="50%">
 
   #### Example of Low Height Misalignment
 
-  <img src="https://github.com/TPots/e491-project/pictures/alignment_low.png" width = "50%" height="50%">
+  <img src="https://github.com/TPots/e491-project/blob/main/pictures/alignment_low.png" width = "50%" height="50%">
 
 ## Using an Azure Kinect Tracker
 
