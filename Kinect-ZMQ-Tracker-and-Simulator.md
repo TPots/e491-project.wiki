@@ -1,4 +1,4 @@
-# Editing Azure Kinect ZMQ Tracker and Simulator 
+# Azure Kinect ZMQ Tracker and Simulator 
 ## Introduction
 
 The **KinectZMQ** application tracks user eye position and publishes data to a ZMQ socket.
