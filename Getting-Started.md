@@ -139,12 +139,7 @@ The number of displays the setup contains are entered into the field "Number of 
 
   <img src="https://github.com/TPots/e491-project/blob/main/pictures/alignment_low.png" width = "50%" height="50%">
 
-## Using an Azure Kinect Tracker
+## Setting up User Tracker
+- If using an Azure Kinect device, you may use the provided `KinectZMQ` server application or the `KinectSim` server application.
+- To use other tracking devices, take a look at (this page)[page] on instructions on how to create your own ZMQ server
 
-To set up the Azure Kinect, please follow the official Microsoft documentation: 
-- [Azure Kinect SDK](https://docs.microsoft.com/en-us/azure/kinect-dk/set-up-azure-kinect-dk)
-- [Azure Kinect Body Tracking SDK](https://docs.microsoft.com/en-us/azure/kinect-dk/body-sdk-setup)
-
-Both the regular SDK and the Body Tracking SDK must be working in order to use GRoTTO.
-
-## Exporting Project
