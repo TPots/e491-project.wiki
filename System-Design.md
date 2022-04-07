@@ -6,6 +6,6 @@ Unfortunately, as of version 1.4.1, the Azure Kinect SDK for .NET does **not** c
 
 The repository for the library can be found here: [k4a.net](https://github.com/bibigone/k4a.net)
 
-## Design Decisions
-
 ## Limitations and Future Work
+
+- Future versions of the project could be updated to accept a variety of peripherals in place of the Azure Kinect, as long as the ZMQ package formatting is correct
