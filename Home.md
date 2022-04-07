@@ -5,5 +5,6 @@ GRoTTO brings a new take on VR experiences and it aims to free users from the co
 - Some demo scenes can be found here: **TODO: INSERT LINK**
 - Setup Instructions for GroTTo can be found on the [Getting Started](https://github.com/TPots/e491-project/wiki/Getting-Started) page
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/24803574/161666501-537b641c-83e5-47bc-918b-f01a143b6ba9.gif)  
-**TODO: Replace with Better Gif**
+
+![Demo Gif](https://user-images.githubusercontent.com/24803574/162147423-6d40a75e-d373-4487-a5d5-5f2e6a514ebe.gif)
+
