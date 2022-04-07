@@ -6,11 +6,11 @@ The following terms are used in the documentation. The terms definitions are as 
 
 | Term  | Description |
 | --- | --- |
-| **Root**| The game object representing the physical device used to track a user's position. Acts as the origin (0,0,0) for the Unity scripts used for tracking and projection.  |
-| **Game object** | A Unity C# class used to define objects that exist in the editor. |
-| **Scriptable object** | A C# class which defines a configurable asset that can be instantiated by Unity. |
-| **Setup object** | A scriptable object that defines the cave configuration parameters used to instantiate the game objects required by the cave scripts. |
-|**Prefab**| A pre-configured Unity game object. |
+| Root | The game object representing the physical device used to track a user's position. Acts as the origin (0,0,0) for the Unity scripts used for tracking and projection.  |
+| Game object | A Unity C# class used to define objects that exist in the editor. |
+| Scriptable object | A C# class which defines a configurable asset that can be instantiated by Unity. |
+| Setup object | A scriptable object that defines the cave configuration parameters used to instantiate the game objects required by the cave scripts. |
+| Prefab | A pre-configured Unity game object. |
 
 ### Coordinate System
 
