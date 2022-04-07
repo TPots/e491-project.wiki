@@ -1,5 +1,3 @@
-#  Kinect Tracker ZMQ Server
-
 ## Introduction
 
 The **KinectZMQ** application tracks user eye position and publishes data to a ZMQ socket.
