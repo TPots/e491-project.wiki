@@ -1,5 +1,6 @@
-## Setting up a new CAVE 
+Please view [Installation and Requirements](https://github.com/TPots/e491-project/wiki/Installation-and-Requirements) to install GRoTTo onto your system.
 
+## Setting up a new CAVE 
 ### Terminology
 
 The following terms are used in the documentation. The terms definitions are as follows:
