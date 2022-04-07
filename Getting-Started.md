@@ -145,4 +145,6 @@ To set up the Azure Kinect, please follow the official Microsoft documentation:
 - [Azure Kinect SDK](https://docs.microsoft.com/en-us/azure/kinect-dk/set-up-azure-kinect-dk)
 - [Azure Kinect Body Tracking SDK](https://docs.microsoft.com/en-us/azure/kinect-dk/body-sdk-setup)
 
+Both the regular SDK and the Body Tracking SDK must be working in order to use GRoTTO.
+
 ## Exporting Project
