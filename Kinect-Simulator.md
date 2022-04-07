@@ -18,7 +18,7 @@ If you have multiple GPUs, you may want to modify the `GpuDeviceID` to the ID of
 
 ## Build
 
-If you already have the `KinectSim.exe` file, skip this step. Otherwise, open `KinectSim/KinectSim.csproj` in Visual Studio and select "Configuration Manager..." in the Build menu. 
+If you already have the `KinectSim.exe` file and have not made any changes to either `KinectPlayback.cs` or `ZMQServer.cs`, skip this step. Otherwise, open `KinectSim/KinectSim.csproj` in Visual Studio and select "Configuration Manager..." in the Build menu. 
 
 [[https://github.com/TPots/e491-project/blob/main/pictures/vsmenu_annotated.jpg]]
 
