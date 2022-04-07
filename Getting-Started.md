@@ -1,3 +1,4 @@
+# Getting Started
 Please view [Installation and Requirements](https://github.com/TPots/e491-project/wiki/Installation-and-Requirements) to install GRoTTo onto your system.
 
 ## Setting up a new CAVE 
