@@ -1,9 +1,3 @@
-## Installation
-
-<img src="https://github.com/TPots/e491-project/blob/main/pictures/github.png" width = "50%" height="50%">
-
-Under the "code" menu on Github download the repository or otherwise clone into a Unity project folder. Open the project in Unity and wait for Unit to load in assets added as part of the repository.
-
 ## Setting up a new CAVE 
 
 ### Terminology
