@@ -1,3 +1,18 @@
+#  Kinect Tracker ZMQ Server
+
+## Introduction
+
+The **KinectZMQ** application tracks user eye position and publishes data to a ZMQ socket.
+* initializes the Kinect sensor and body tracker,
+* passes frames from the sensor to the tracker,
+* pops results from the tracker:
+  * Finds User Eye
+  * Serializes Eye Position and Rotation into a JSON object
+  * Publishes data to localhost, port 12345 using a ZMQ publisher
+
+The **KinectSim** application simulates a Kinect device and uses a prerecorded video instead of live sensor feed. 
+
+
 ## Using an Azure Kinect Tracker
 
 A ZMQ Server for A has been Provided been provided with our project
