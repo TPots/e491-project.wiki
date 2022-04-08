@@ -14,7 +14,7 @@ The **KinectSim** application simulates a Kinect device and uses a prerecorded v
 
 ## Using an Azure Kinect Tracker
 
-A ZMQ Server for A has been Provided been provided with our project
+A ZMQ Server for Azure Kinect has been provided with our project
 
 To set up the Azure Kinect, please follow the official Microsoft documentation and download the required dependencies: 
 - [Azure Kinect SDK](https://docs.microsoft.com/en-us/azure/kinect-dk/set-up-azure-kinect-dk)
